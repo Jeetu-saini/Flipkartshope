@@ -1,0 +1,124 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(245, 221, 225, 0.837);
+}
+.navbar{
+    width:100%;
+    height: 70px;
+    background-color: white;
+    display: flex;
+    
+    
+}
+
+.box{
+    width: 83px;
+    height:25px;
+    background-color:yellow;
+    position: relative;
+    top: 5px;
+    left: 6px;
+    border-radius: 8px;
+}
+.box img{
+    width: 76px;
+    height: 60px;
+    position: relative;
+    bottom: 19px;
+    left: 3px;
+}
+.Travel{
+    width: 80px;
+    height: 26px;
+    background-color: rgba(238, 236, 236, 0.994);
+    position: relative;
+    left: 18px;
+    bottom: -4.5px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+
+}
+.Travel i{
+    margin-top: 4px;
+}
+.location{
+/* color: white; */
+position: relative;
+left: 480px;
+top: 7px;
+font-size: 10px;
+font-weight:700 ;
+}
+.location span{
+    color: rgb(83, 83, 213);
+}
+.search input{
+    width: 400px;
+    position: absolute;
+    top: 39px;
+    left: 7px;
+    height: 25px;
+    border: 1px solid aqua;
+}
+.search i{
+    width: 20px;
+    height: 15px;
+    position: relative;
+    top: 43px;
+    z-index: 5;
+    right: 331px;
+    
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    position: relative;
+    left: 250px;
+    bottom: 30px;
+    font-size: 15px;
+}
+
+select,option{
+width: 15px;
+height: 15px;
+border: 1px solid white;
+} 
+.line{
+    width: 100%;
+    height: 0.8px;
+    background-color: rgb(127, 125, 125);
+    position: relative;
+    bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.line1{
+    width: 100%;
+    height: 0.8px;
+    background-color: rgb(127, 125, 125);
+    position: relative;
+    top: 20px;
+}
+.image img{
+    height: 25px;
+}
+.image h6{
+    position: relative;
+    bottom: 5px;
+}
+.main-image img{
+    width: 275px;
+    height: 130px;
+    position: relative;
+    top: 30px;
+}
+
+    
+
+
