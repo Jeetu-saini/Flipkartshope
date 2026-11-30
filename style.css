@@ -97,6 +97,7 @@ border: 1px solid white;
     bottom: 20px;
     display: flex;
     justify-content: space-between;
+    
 }
 .line1{
     width: 100%;
@@ -113,10 +114,37 @@ border: 1px solid white;
     bottom: 5px;
 }
 .main-image img{
-    width: 275px;
+    width: 271px;
     height: 130px;
     position: relative;
     top: 30px;
+}
+.Shoes-container{
+    width: 99.5vw;
+    height: 200px;
+    border: 15px solid hsla(153, 44%, 50%, 0.717);;
+    position: relative;
+    top: 35px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.image-box img{
+    width: 120px;
+    height: 120px;
+    justify-content: center;
+}
+.shoes{
+    width: 160px;
+    height: 160px;
+    background-color: white;
+    justify-content: center;
+    margin: auto;
+}
+.shoes img{
+    position: relative;
+    left: 25px;
+    top: 8px;
+    box-shadow: 1.5px 5px rgb(138, 135, 135);
 }
 
     
