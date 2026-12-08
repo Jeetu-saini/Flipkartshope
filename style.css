@@ -63,7 +63,7 @@ font-weight:700 ;
     top: 39px;
     left: 7px;
     height: 25px;
-    border: 1px solid aqua;
+    border: 1px solid rgb(86, 85, 85);
 }
 .search i{
     width: 20px;
@@ -119,10 +119,12 @@ border: 1px solid white;
     position: relative;
     top: 30px;
 }
+
+ /* Shoes-container  */
 .Shoes-container{
     width: 99.5vw;
     height: 200px;
-    border: 15px solid hsla(153, 44%, 50%, 0.717);;
+    border: 15px ridge hsla(153, 32%, 87%, 0.717);;
     position: relative;
     top: 35px;
     display: flex;
@@ -134,11 +136,17 @@ border: 1px solid white;
     justify-content: center;
 }
 .shoes{
-    width: 160px;
+    width: 150px;
     height: 160px;
     background-color: white;
     justify-content: center;
     margin: auto;
+    position: relative;
+    top: 6px;
+}
+.shoes:hover{
+    box-shadow: 2px 4px rgb(187, 186, 186);
+    transition: 1s;
 }
 .shoes img{
     position: relative;
@@ -146,6 +154,126 @@ border: 1px solid white;
     top: 8px;
     box-shadow: 1.5px 5px rgb(138, 135, 135);
 }
+.text-list{
+    
+    margin-left:18px ;
+    margin-top: 4px;
+}
+.text-list span{
+    font-size:10px;
+}
+
+/* Cup-container */
+
+.Cup-container{
+    /* width: 99.5vw;
+    height: 180px;
+    background-color: rgb(238, 230, 230); */
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 45px;
+
+}
+.Cup-box{
+    width: 160px;
+    height: 230px;
+    background-color: rgb(224, 227, 230);
+    border: 3px ridge rgb(168, 165, 165);
+}
+.Cup-box img{
+    width: 140px;
+    height: 180px;
+    border-radius: 5px;
+    position: relative;
+    left: 9px;
+    top: 10px;
+
+}
+.cup-text{
+    font-size: 10px;
+    margin-top: 5px;
+    margin-left: 8px;
+}
+.cup-text p{
+    font-size: 11px;
+    color: rgba(71, 70, 70, 0.986);
+}
+.cup-text h6{
+    font-size: 10px;
+}
+
+/* shirt-container */
+
+.shirt-container{
+     display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 50px;
+}
+.shirt-box{
+    width: 160px;
+    height: 230px;
+    background-color: rgb(224, 227, 230);
+    border: 3px ridge rgb(168, 165, 165);
+}
+.shirt-box img{
+     width: 140px;
+    height: 180px;
+    border-radius: 5px;
+    position: relative;
+    left: 9px;
+    top: 10px;
+}
+.shirt-text{
+    font-size: 10px;
+    margin-top: 5px;
+    margin-left: 8px;
+}
+.shirt-text p{
+    font-size: 11px;
+    color: rgba(71, 70, 70, 0.986);
+}
+.shirt-text h6{
+    font-size: 10px;
+}
+
+/* watch-containe */
+
+.watch-container{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 55px; 
+}
+.watch-box{
+    width: 160px;
+    height: 230px;
+    background-color: rgb(224, 227, 230);
+    border: 3px ridge rgb(168, 165, 165);
+}
+.watch-box img{
+     width: 140px;
+    height: 180px;
+    border-radius: 5px;
+    position: relative;
+    left: 9px;
+    top: 10px;
+}
+.watch-text{
+    font-size: 10px;
+    margin-top: 5px;
+    margin-left: 8px;
+}
+.watch-text p{
+    font-size: 11px;
+    color: rgba(71, 70, 70, 0.986);
+}
+.watch-text h6{
+    font-size: 10px;
+}
+
+
 
     
 
