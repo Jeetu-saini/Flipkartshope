@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 body{
-    background-color: rgba(245, 221, 225, 0.837);
+    background-color: rgba(186, 183, 183, 0.837);
 }
 .navbar{
     width:100%;
@@ -75,13 +75,15 @@ font-weight:700 ;
     
 }
 .container{
+    width: 251px;
     display: flex;
     justify-content: center;
     gap: 25px;
     position: relative;
-    left: 250px;
+    left: 516px;
     bottom: 30px;
     font-size: 15px;
+   
 }
 
 select,option{
@@ -95,8 +97,11 @@ border: 1px solid white;
     background-color: rgb(127, 125, 125);
     position: relative;
     bottom: 20px;
+    /* top: 70px; */
     display: flex;
     justify-content: space-between;
+    z-index: 8;
+    /* position: fixed; */
     
 }
 .line1{
@@ -120,6 +125,7 @@ border: 1px solid white;
     top: 30px;
 }
 
+
  /* Shoes-container  */
 .Shoes-container{
     width: 99.5vw;
@@ -129,11 +135,13 @@ border: 1px solid white;
     top: 35px;
     display: flex;
     justify-content: space-evenly;
+    
 }
 .image-box img{
     width: 120px;
     height: 120px;
     justify-content: center;
+    
 }
 .shoes{
     width: 150px;
@@ -173,6 +181,7 @@ border: 1px solid white;
     justify-content: space-evenly;
     position: relative;
     top: 45px;
+    
 
 }
 .Cup-box{
@@ -270,6 +279,73 @@ border: 1px solid white;
     color: rgba(71, 70, 70, 0.986);
 }
 .watch-text h6{
+    font-size: 10px;
+}
+.silver-container{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 60px
+}
+.silver-box{
+     width: 160px;
+    height: 230px;
+    background-color: rgb(224, 227, 230);
+    border: 3px ridge rgb(168, 165, 165); 
+}
+.silver-box img{
+     width: 140px;
+    height: 180px;
+    border-radius: 5px;
+    position: relative;
+    left: 9px;
+    top: 10px;
+}
+.silver-text{
+    font-size: 10px;
+    margin-top: 5px;
+    margin-left: 8px;
+}
+.silver-text p{
+    font-size: 11px;
+    color: rgba(71, 70, 70, 0.986);
+}
+.silver-text h6{
+    font-size: 10px;
+}
+
+/* Flowers-container */
+
+.Flowers-container{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 65px
+}
+.Flowers-box{
+    width: 160px;
+    height: 230px;
+    background-color: rgb(224, 227, 230);
+    border: 3px ridge rgb(168, 165, 165);
+}
+.Flowers-box img{
+    width: 140px;
+    height: 180px;
+    border-radius: 5px;
+    position: relative;
+    left: 9px;
+    top: 10px;
+}
+.Flowers-text{
+    font-size: 10px;
+    margin-top: 5px;
+    margin-left: 8px;
+}
+.Flowers-text p{
+    font-size: 11px;
+    color: rgba(71, 70, 70, 0.986);
+}
+.Flowers-text h6{
     font-size: 10px;
 }
 
