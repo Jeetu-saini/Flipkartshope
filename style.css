@@ -172,6 +172,42 @@ border: 1px solid white;
     font-size:10px;
 }
 
+
+/* Similar Products */
+
+ .similar-container{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 40px
+}
+.similar-box{
+    width: 160px;
+    height: 230px;
+    background-color: rgb(224, 227, 230);
+    border: 3px ridge rgb(168, 165, 165);
+}
+.similar-box img{
+    width: 140px;
+    height: 180px;
+    border-radius: 5px;
+    position: relative;
+    left: 9px;
+    top: 10px;
+}
+.similar-text{
+    font-size: 10px;
+    margin-top: 5px;
+    margin-left: 8px;
+}
+.similar-text p{
+    font-size: 11px;
+    color: rgba(71, 70, 70, 0.986);
+}
+.similar-text h6{
+    font-size: 10px;
+}
+
 /* Cup-container */
 
 .Cup-container{
@@ -350,21 +386,19 @@ border: 1px solid white;
     font-size: 10px;
 }
 
- /* Similar Products */
-
- .similar-container{
+ .ceiling-container{
     display: flex;
     justify-content: space-evenly;
     position: relative;
-    top: 70px
+    top: 65px
 }
-.similar-box{
+.ceiling-box{
     width: 160px;
     height: 230px;
     background-color: rgb(224, 227, 230);
     border: 3px ridge rgb(168, 165, 165);
 }
-.similar-box img{
+.ceiling-box img{
     width: 140px;
     height: 180px;
     border-radius: 5px;
@@ -372,18 +406,19 @@ border: 1px solid white;
     left: 9px;
     top: 10px;
 }
-.similar-text{
+.ceiling-text{
     font-size: 10px;
     margin-top: 5px;
     margin-left: 8px;
 }
-.similar-text p{
+.ceiling-text p{
     font-size: 11px;
     color: rgba(71, 70, 70, 0.986);
 }
-.similar-text h6{
+.ceiling-text h6{
     font-size: 10px;
 }
+
 
 
 
