@@ -418,6 +418,9 @@ border: 1px solid white;
 .ceiling-text h6{
     font-size: 10px;
 }
+
+/* footer */
+
 .footer-white{
     width:100% ;
     height: 30px;
@@ -466,11 +469,70 @@ border: 1px solid white;
     font-weight: 800;
 }
 
+.footer-col-line{
+    border-left:1px solid #454d5e ;
+    padding-left: 10px;
+    height: 125px;
+    position: relative;
+    top: 25px;
+}
+
 ul{
     list-style: none;
     font-size: 7px;
     position: relative;
     top: 20px;
+}
+.footer-text span{
+    font-size: 8px;
+    position: relative;
+    top: 25px;
+    color: #8c8c8e;
+    right: 5px;
+}
+
+/* footer-logo i */
+
+.footer-logo i{
+    position: relative;
+    top: 30px;
+    right: 30px;
+    font-size: 12px; 
+    padding-left: 20px;
+    width: 10px;
+    
+    /* font-weight: bold; */
+
+}
+
+.footer-bottom-line{
+    border-top:1px solid #454d5e  ;
+    padding-top: 15px;
+    /* height: 125px; */
+    position: relative;
+    top: 25px;
+}
+
+.footer-container-image{
+    display:flex ;
+    position: relative;
+    top: 20px;
+    font-size: 9px;
+    justify-content: space-evenly;
+    color: white;
+    position: relative;
+    top: 30px;
+    
+
+    
+}
+
+.footer-image img{
+    width: 9px;
+    
+}
+.footer-last img{
+    width: 190px;
 }
 
 
